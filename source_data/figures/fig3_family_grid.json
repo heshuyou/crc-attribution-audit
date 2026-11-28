@@ -1,0 +1,199 @@
+{
+  "rows": [
+    {
+      "backbone": "ResNet-50",
+      "family": "Grad-CAM, layer4",
+      "acc_internal": 0.9984,
+      "acc_external": 0.9167,
+      "p_internal": 0.0852,
+      "p_external": 0.1624,
+      "diff": 0.0772227601609381,
+      "ci": [
+        0.06817397662289111,
+        0.09591256624833809
+      ],
+      "folds_positive": 5,
+      "interval": "patch bootstrap"
+    },
+    {
+      "backbone": "ResNet-50",
+      "family": "Occlusion, 28 px window, 28 px stride",
+      "acc_internal": 0.9984,
+      "acc_external": 0.9167,
+      "p_internal": 0.0248,
+      "p_external": 0.1124,
+      "diff": 0.08768133203829451,
+      "ci": [
+        0.07559842990343858,
+        0.09828922158902077
+      ],
+      "folds_positive": 5,
+      "interval": "patch bootstrap"
+    },
+    {
+      "backbone": "ResNet-50",
+      "family": "Integrated gradients, zero baseline, 32 steps",
+      "acc_internal": 0.9984,
+      "acc_external": 0.9167,
+      "p_internal": 0.0998,
+      "p_external": 0.0907,
+      "diff": -0.009153461881261784,
+      "ci": [
+        -0.029788092561789326,
+        0.012014474988011923
+      ],
+      "folds_positive": 1,
+      "interval": "patch bootstrap"
+    },
+    {
+      "backbone": "ConvNeXt-T",
+      "family": "Grad-CAM, layer4",
+      "acc_internal": 0.9981199999999999,
+      "acc_external": 0.9333333333333333,
+      "p_internal": 0.1626713860968147,
+      "p_external": 0.20694488728738794,
+      "diff": 0.04427350119057328,
+      "ci": [
+        0.030730247407320846,
+        0.05781675497382571
+      ],
+      "folds_positive": 5,
+      "interval": "fold t"
+    },
+    {
+      "backbone": "ViT-B/16",
+      "family": "Integrated gradients, zero baseline, 32 steps",
+      "acc_internal": 0.9964999999999999,
+      "acc_external": 0.95,
+      "p_internal": 0.07332759061922328,
+      "p_external": 0.05911036601308921,
+      "diff": -0.014217224606134074,
+      "ci": [
+        -0.0339681294768748,
+        0.005533680264606652
+      ],
+      "folds_positive": 1,
+      "interval": "fold t"
+    },
+    {
+      "backbone": "ConvNeXt-T",
+      "family": "Integrated gradients, zero baseline, 32 steps",
+      "acc_internal": 0.9981199999999999,
+      "acc_external": 0.9333333333333333,
+      "p_internal": 0.06222086702520498,
+      "p_external": 0.10189382074532485,
+      "diff": 0.03967295372011987,
+      "ci": [
+        0.012899265193074588,
+        0.06644664224716515
+      ],
+      "folds_positive": 5,
+      "interval": "fold t"
+    },
+    {
+      "backbone": "Swin-T",
+      "family": "Grad-CAM, layer4",
+      "acc_internal": 0.9978899999999999,
+      "acc_external": 0.9366666666666668,
+      "p_internal": 0.061787910307898666,
+      "p_external": 0.13384666480688434,
+      "diff": 0.07205875449898567,
+      "ci": [
+        0.04811739974542739,
+        0.09600010925254396
+      ],
+      "folds_positive": 5,
+      "interval": "fold t"
+    },
+    {
+      "backbone": "UNI, frozen probe",
+      "family": "Integrated gradients, zero baseline, 32 steps",
+      "acc_internal": 1.0,
+      "acc_external": 0.9343434343434344,
+      "p_internal": 0.001973465970346633,
+      "p_external": -0.013691129151080271,
+      "diff": -0.015664595121426903,
+      "ci": [
+        -0.04279502898370533,
+        0.012282298958402169
+      ],
+      "folds_positive": null,
+      "interval": "single fold"
+    },
+    {
+      "backbone": "Phikon-v2, frozen probe",
+      "family": "Integrated gradients, zero baseline, 32 steps",
+      "acc_internal": 1.0,
+      "acc_external": 0.9292929292929293,
+      "p_internal": 0.033565708913360325,
+      "p_external": 0.011977288800065917,
+      "diff": -0.021588420113294406,
+      "ci": [
+        -0.045774289550146174,
+        0.004553570931941374
+      ],
+      "folds_positive": null,
+      "interval": "single fold"
+    }
+  ],
+  "extra": {
+    "swin_cam": {
+      "p_internal": 0.061787910307898666,
+      "p_external": 0.13384666480688434,
+      "diff": 0.07205875449898567,
+      "ci": [
+        0.04811739974542739,
+        0.09600010925254396
+      ],
+      "folds_positive": 5
+    },
+    "vit_cam_degenerate": {
+      "p_internal": -2.8071379420733214e-09,
+      "p_external": -1.2417634328206375e-10,
+      "diff": 2.6829615987912576e-09,
+      "ci": [
+        -1.435463206678445e-09,
+        6.80138640426096e-09
+      ],
+      "folds_positive": 4,
+      "fold_values": [
+        4.3649866123392124e-09,
+        -8.654714834810505e-10,
+        7.525838986791746e-09,
+        1.7873867593630395e-09,
+        6.020671189433396e-10
+      ],
+      "score_range_median": 0.0,
+      "score_sd_median": 0.0,
+      "n_per_cohort": 990,
+      "folds": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ]
+    }
+  },
+  "by_project": {
+    "TCGA-COAD": {
+      "n_slides": 8,
+      "p_mean_blocks": 0.21113619303202236,
+      "p_mean_slides": 0.21113619303202236,
+      "p_slide_min": 0.06806805164863663,
+      "p_slide_max": 0.38525975475495217
+    },
+    "TCGA-READ": {
+      "n_slides": 8,
+      "p_mean_blocks": 0.17331228276840796,
+      "p_mean_slides": 0.17331228276840793,
+      "p_slide_min": 0.0556829377072669,
+      "p_slide_max": 0.2543075706639986
+    },
+    "leave_one_slide_out": {
+      "min": 0.17935520344323272,
+      "max": 0.20132699124641176
+    },
+    "pooled_slide_mean": 0.19222423790021514
+  }
+}

@@ -1,0 +1,100 @@
+{
+  "cohort_means_back_excluded": {
+    "crcval_external": {
+      "p_raw": 0.1757,
+      "p_norm": 0.2147,
+      "prob": 0.9039,
+      "entropy": 0.422,
+      "del_cam_raw": 0.7004,
+      "del_inv_raw": 0.5247
+    },
+    "nct_internal": {
+      "p_raw": 0.0913,
+      "p_norm": 0.0971,
+      "prob": 0.9519,
+      "entropy": 0.2872,
+      "del_cam_raw": 0.7334,
+      "del_inv_raw": 0.6421
+    },
+    "tcga": {
+      "p_raw": 0.2066,
+      "p_norm": 0.3105,
+      "prob": 0.6955,
+      "entropy": 0.9651,
+      "del_cam_raw": 0.4122,
+      "del_inv_raw": 0.2056
+    }
+  },
+  "tcga_bootstrap_ci_back_excluded": [
+    0.1559,
+    0.2381
+  ],
+  "tcga_n_slides": 16,
+  "pairwise": {
+    "crcval_minus_internal": {
+      "mean": 0.0844,
+      "ci": [
+        0.065,
+        0.1109
+      ],
+      "wilcoxon_p": 0.001953125,
+      "n_settings": 10
+    },
+    "tcga_minus_crcval": {
+      "mean": 0.0324,
+      "ci": [
+        -0.0195,
+        0.0928
+      ],
+      "wilcoxon_p": 0.037109375,
+      "n_settings": 10
+    },
+    "tcga_minus_internal": {
+      "mean": 0.1168,
+      "ci": [
+        0.0638,
+        0.1848
+      ],
+      "wilcoxon_p": 0.001953125,
+      "n_settings": 10
+    }
+  },
+  "slide_stain": {
+    "rho": 0.2118,
+    "p": 0.4311,
+    "n": 16
+  },
+  "pred_mix_back_excluded": {
+    "crcval_external": {
+      "ADI": 0.126,
+      "DEB": 0.135,
+      "LYM": 0.128,
+      "MUC": 0.124,
+      "MUS": 0.158,
+      "NORM": 0.126,
+      "STR": 0.064,
+      "TUM": 0.141
+    },
+    "nct_internal": {
+      "ADI": 0.125,
+      "DEB": 0.125,
+      "LYM": 0.124,
+      "MUC": 0.124,
+      "MUS": 0.125,
+      "NORM": 0.124,
+      "STR": 0.125,
+      "TUM": 0.126
+    },
+    "tcga": {
+      "ADI": 0.002,
+      "DEB": 0.372,
+      "LYM": 0.005,
+      "MUC": 0.205,
+      "MUS": 0.245,
+      "NORM": 0.032,
+      "STR": 0.087,
+      "TUM": 0.052
+    }
+  },
+  "note": "model-slide correlation rho 0.119 p 0.132 uses 160 non-independent points; the slide-level value above is the valid one"
+}

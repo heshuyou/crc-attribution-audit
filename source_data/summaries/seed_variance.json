@@ -1,0 +1,100 @@
+{
+  "resnet": [
+    {
+      "seed": 1,
+      "acc_internal": 0.9972,
+      "acc_external": 0.9166666666666666,
+      "p_internal": 0.09536470999621381,
+      "p_external": 0.16842667453668334
+    },
+    {
+      "seed": 2,
+      "acc_internal": 0.9983,
+      "acc_external": 0.9222222222222223,
+      "p_internal": 0.08752740091747707,
+      "p_external": 0.15928720235072
+    },
+    {
+      "seed": 3,
+      "acc_internal": 0.9983,
+      "acc_external": 0.9111111111111111,
+      "p_internal": 0.07009884451675896,
+      "p_external": 0.144048621219517
+    },
+    {
+      "seed": 42,
+      "ckpt": "03_naive_fold1.pt",
+      "acc_internal": 0.99815,
+      "acc_external": 0.9277777777777778,
+      "p_internal": 0.06575357477472286,
+      "p_external": 0.1443186899026235
+    },
+    {
+      "seed_variance": {
+        "n_seeds": 4,
+        "diff_mean": 0.07433416445109278,
+        "diff_sd": 0.0029605480985178834,
+        "diff_values": [
+          0.0731,
+          0.0718,
+          0.0739,
+          0.0786
+        ],
+        "p_internal_mean": 0.07968613255129318,
+        "p_internal_sd": 0.014063374871647785,
+        "p_external_mean": 0.15402029700238595,
+        "p_external_sd": 0.011956023640071343,
+        "seeds_positive": 4
+      }
+    }
+  ],
+  "vit": [
+    {
+      "seed": 1,
+      "acc_internal": 0.99675,
+      "acc_external": 0.9388888888888889,
+      "p_internal": 0.07249004642168681,
+      "p_external": 0.047403114575027216
+    },
+    {
+      "seed": 2,
+      "acc_internal": 0.99655,
+      "acc_external": 0.9444444444444444,
+      "p_internal": 0.1256518636388008,
+      "p_external": 0.09380856129068016
+    },
+    {
+      "seed": 3,
+      "acc_internal": 0.99635,
+      "acc_external": 0.95,
+      "p_internal": 0.08514850955418866,
+      "p_external": 0.07062078115878383
+    },
+    {
+      "seed": 42,
+      "ckpt": "16_vit_naive_fold1.pt",
+      "acc_internal": 0.9964,
+      "acc_external": 0.9555555555555556,
+      "p_internal": 0.07574408653784882,
+      "p_external": 0.041784163018820264
+    },
+    {
+      "seed_variance": {
+        "n_seeds": 4,
+        "diff_mean": -0.026354471527303407,
+        "diff_sd": 0.008745449745017992,
+        "diff_values": [
+          -0.0251,
+          -0.0318,
+          -0.0145,
+          -0.034
+        ],
+        "p_internal_mean": 0.08975862653813127,
+        "p_internal_sd": 0.02452338230361718,
+        "p_external_mean": 0.06340415501082787,
+        "p_external_sd": 0.023804516118811597,
+        "seeds_positive": 0
+      }
+    }
+  ]
+}

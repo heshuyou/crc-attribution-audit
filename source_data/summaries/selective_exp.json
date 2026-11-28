@@ -1,0 +1,49 @@
+{
+  "external": [
+    {
+      "scorer": "combined",
+      "aurc": 0.0286,
+      "aurc_sd": 0.0069,
+      "acc_full": 0.9077,
+      "acc90": 0.9345,
+      "acc80": 0.9516,
+      "acc70": 0.9614
+    },
+    {
+      "scorer": "confidence",
+      "aurc": 0.0198,
+      "aurc_sd": 0.0116,
+      "acc_full": 0.9077,
+      "acc90": 0.9562,
+      "acc80": 0.9768,
+      "acc70": 0.9836
+    },
+    {
+      "scorer": "polarity",
+      "aurc": 0.0557,
+      "aurc_sd": 0.0054,
+      "acc_full": 0.9077,
+      "acc90": 0.9187,
+      "acc80": 0.9276,
+      "acc70": 0.9325
+    }
+  ],
+  "paired_vs_confidence": {
+    "polarity": {
+      "mean_delta": 0.035896651418188694,
+      "wilcoxon_p": 0.0625,
+      "n": 5
+    },
+    "combined": {
+      "mean_delta": 0.008867668213979581,
+      "wilcoxon_p": 0.0625,
+      "n": 5
+    }
+  },
+  "error_auc": {
+    "polarity": 0.6464321297840542,
+    "confidence": 0.8935750990924648
+  },
+  "n_external_per_fold": 600,
+  "n_internal_per_fold": 400
+}

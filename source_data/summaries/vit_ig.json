@@ -1,0 +1,23 @@
+{
+  "per_cohort": {
+    "internal": {
+      "mean": 0.07574408472276933,
+      "n": 198
+    },
+    "external": {
+      "mean": 0.04178415957698363,
+      "n": 198
+    }
+  },
+  "contrast": {
+    "external_minus_internal": -0.033959925145785705,
+    "ci_low": -0.06861559458203219,
+    "ci_high": -0.002221175856737484,
+    "all_positive": false,
+    "ci_basis": "patch bootstrap, 2000 resamples, independent cohorts"
+  },
+  "n_per_cohort": 200,
+  "folds": [
+    1
+  ]
+}

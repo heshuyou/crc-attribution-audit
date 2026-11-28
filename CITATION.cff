@@ -1,0 +1,28 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the manuscript below."
+type: software
+title: "Family and backbone jointly set the sign of the domain sensitivity of attribution rankings: a stain-matched counterfactual audit across three colorectal H&E cohorts"
+abstract: "Code, frozen summary data, and final figures for an audit of attribution faithfulness across three colorectal H&E cohorts."
+authors:
+  - family-names: He
+    given-names: Shuyou
+    affiliation: "School of Applied Technology, Dalian Neusoft University of Information, Dalian 116023, China"
+  - family-names: Zhang
+    given-names: Dongqing
+    affiliation: "School of Applied Technology, Dalian Neusoft University of Information, Dalian 116023, China"
+  - family-names: Jia
+    given-names: Ning
+    affiliation: "School of Applied Technology, Dalian Neusoft University of Information, Dalian 116023, China"
+  - family-names: Wen
+    given-names: Shuang
+    affiliation: "Department of Pathology, Dalian Friendship Hospital, Dalian 116001, China"
+year: 2026
+license: MIT
+version: "1.0.0"
+keywords:
+  - computational pathology
+  - explainable artificial intelligence
+  - attribution faithfulness
+  - domain shift
+  - stain variation
+  - selective prediction

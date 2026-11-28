@@ -1,0 +1,49 @@
+{
+  "summary": [
+    {
+      "arm": "matched",
+      "p": 0.007,
+      "p_sd": 0.046,
+      "del_cam": 0.213,
+      "del_inv": 0.206,
+      "conf_own_class": 0.758,
+      "p_raw_class": 0.254,
+      "flip_rate": 0.723,
+      "n": 960
+    },
+    {
+      "arm": "raw",
+      "p": 0.179,
+      "p_sd": 0.154,
+      "del_cam": 0.503,
+      "del_inv": 0.324,
+      "conf_own_class": 0.672,
+      "p_raw_class": 0.672,
+      "flip_rate": 0.0,
+      "n": 960
+    }
+  ],
+  "slide_bootstrap": {
+    "matched": [
+      0.001,
+      0.013
+    ],
+    "raw": [
+      0.137,
+      0.221
+    ]
+  },
+  "matched_vs_raw_wilcoxon_p": 7.849526548031477e-15,
+  "n_slides": 16,
+  "cls_fixed": [
+    "ADI",
+    "BACK",
+    "DEB",
+    "LYM",
+    "MUC",
+    "MUS",
+    "NORM",
+    "STR",
+    "TUM"
+  ]
+}
